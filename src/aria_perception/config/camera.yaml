@@ -1,0 +1,7 @@
+camera_node:
+  ros__parameters:
+    jetson_host: "10.42.0.2"
+    jetson_port: 9000
+    publish_rate: 5.0
+    frame_id: "camera_color_optical_frame"
+    target_label: "person"
